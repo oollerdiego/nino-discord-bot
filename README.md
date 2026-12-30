@@ -6,9 +6,11 @@ O **Nino** foi um bot de Discord que desenvolvi e mantive de **2022 a 2026**, co
 
 O Nino nasceu como **projeto de estudo** — e, como estudo, ele passou das expectativas: virou produto com usuários reais, API própria, economia interna e loja. O problema foi a régua mudar no meio do caminho sem o planejamento acompanhar.
 
-Faltou planejar duas coisas. A **arquitetura para escalar**: ele cresceu comando a comando e ficou insustentável de manter e evoluir — como um professor meu resumiu, o que mais pesa em projetos quando escalam é a falta de planejamento. E o **negócio**: quem pagaria, quanto e por quê. A monetização entrou depois, aos poucos (doações e loja de Penas via Pix), e se mostrou inviável para sustentar o projeto.
+A gente conseguiu desenvolver e estruturar uma base inicial que funcionava — mas ela não era o que eu queria escalar. Sem modularização e reaproveitamento de verdade, cada mudança virava retrabalho: mudar aqui, mudar ali, de novo e de novo. Manter o Nino ficou chato, repetitivo e estressante, e essa falta de manutenabilidade pesou tanto quanto qualquer outra coisa. Como um professor meu resumiu: o que mais pesa em projetos quando escalam é a falta de planejamento.
 
-Em 2026 encerrei o Nino. A lição que ficou: construir eu já sabia; o que faltou foi planejar o negócio antes de crescer o produto. Este repositório é a **versão final que rodou em produção**, publicada como portfólio e registro de como ele funcionava por trás. Não está mais no ar.
+O negócio também não foi planejado: quem pagaria, quanto e por quê. A monetização entrou depois, aos poucos (doações e loja de Penas via Pix), sem um modelo que sustentasse o projeto.
+
+Em 2026 encerrei o Nino. A lição que ficou: construir eu já sabia; o que faltou foi planejar — a arquitetura para manter e escalar, e o negócio — antes de crescer o produto. Este repositório é a **versão final que rodou em produção**, publicada como portfólio e registro de como ele funcionava por trás. Não está mais no ar.
 
 ## Números
 
