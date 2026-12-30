@@ -4,9 +4,11 @@ O **Nino** foi um bot de Discord que desenvolvi e mantive de **2022 a 2026**, co
 
 ## Por que foi descontinuado
 
-O Nino nasceu como **projeto de estudo** e não atingiu as expectativas para virar produto sustentável. A causa principal foi a **falta de planejamento**: ele cresceu comando a comando, sem arquitetura pensada para escalar, e com o tempo ficou insustentável de manter e evoluir. Como um professor meu resumiu: o que mais pesa em projetos quando escalam é a falta de planejamento — foi exatamente o que aconteceu aqui.
+O Nino nasceu como **projeto de estudo** — e, como estudo, ele passou das expectativas: virou produto com usuários reais, API própria, economia interna e loja. O problema foi a régua mudar no meio do caminho sem o planejamento acompanhar.
 
-A monetização também não fechou a conta: mesmo colocando aos poucos (loja de Penas via Pix), ela se mostrou inviável para sustentar o projeto. Em 2026 encerrei o Nino. Este repositório é a **versão final que rodou em produção**, publicada como portfólio e registro de como ele funcionava por trás. Não está mais no ar.
+Faltou planejar duas coisas. A **arquitetura para escalar**: ele cresceu comando a comando e ficou insustentável de manter e evoluir — como um professor meu resumiu, o que mais pesa em projetos quando escalam é a falta de planejamento. E o **negócio**: quem pagaria, quanto e por quê. A monetização entrou depois, aos poucos (doações e loja de Penas via Pix), e se mostrou inviável para sustentar o projeto.
+
+Em 2026 encerrei o Nino. A lição que ficou: construir eu já sabia; o que faltou foi planejar o negócio antes de crescer o produto. Este repositório é a **versão final que rodou em produção**, publicada como portfólio e registro de como ele funcionava por trás. Não está mais no ar.
 
 ## Números
 
