@@ -6,11 +6,11 @@ O **Nino** foi um bot de Discord que desenvolvi e mantive de **2022 a 2026**, co
 
 O Nino nasceu como **projeto de estudo** — e, como estudo, ele passou das expectativas: virou produto com usuários reais, API própria, economia interna e loja. O problema foi a régua mudar no meio do caminho sem o planejamento acompanhar.
 
-A gente conseguiu desenvolver e estruturar uma base inicial que funcionava — mas ela não era o que eu queria escalar. Sem modularização e reaproveitamento de verdade, cada mudança virava retrabalho: mudar aqui, mudar ali, de novo e de novo. Manter o Nino ficou chato, repetitivo e estressante, e essa falta de manutenabilidade pesou tanto quanto qualquer outra coisa. Como um professor meu resumiu: o que mais pesa em projetos quando escalam é a falta de planejamento.
+O peso real foi o negócio. Depois que ele deixou de ser estudo e virou projeto real, passou a exigir investimento cada vez maior — tempo, manutenção, atualização atrás de atualização — e o retorno não vinha do jeito que precisava vir. A monetização entrou depois, aos poucos (doações e loja de Penas via Pix), sem um modelo planejado de quem pagaria, quanto e por quê.
 
-O negócio também não foi planejado: quem pagaria, quanto e por quê. A monetização entrou depois, aos poucos (doações e loja de Penas via Pix), sem um modelo que sustentasse o projeto.
+A parte técnica cobrou junto: a base inicial funcionava, mas não era o que eu queria escalar. Sem modularização e reaproveitamento de verdade, cada mudança virava retrabalho — mudar aqui, mudar ali, de novo e de novo — e manter o Nino ficou chato, repetitivo e estressante. Como um professor meu resumiu: o que mais pesa em projetos quando escalam é a falta de planejamento.
 
-Em 2026 encerrei o Nino. A lição que ficou: construir eu já sabia; o que faltou foi planejar — a arquitetura para manter e escalar, e o negócio — antes de crescer o produto. Este repositório é a **versão final que rodou em produção**, publicada como portfólio e registro de como ele funcionava por trás. Não está mais no ar.
+Com isso, decidi encerrar o Nino e focar em outras coisas — principalmente na faculdade e em novos projetos pessoais. A lição que ficou: construir eu já sabia; o que faltou foi planejar — o negócio e a arquitetura para manter e escalar — antes de crescer o produto. Este repositório é a **versão final que rodou em produção**, publicada como portfólio e registro de como ele funcionava por trás. Não está mais no ar.
 
 ## Números
 
